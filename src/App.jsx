@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { skillList } from './data.js';
 
 function App() {
-  const [index, setIndex] = useState(1); // start at Work Ethic to match sample
+  const [index, setIndex] = useState(0);
   const current = skillList[index];
 
   const goPrev = () => {
